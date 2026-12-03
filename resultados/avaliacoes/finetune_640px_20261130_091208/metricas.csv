@@ -1,0 +1,2 @@
+modelo,pesos,resolucao,precisao,recall,map50,map50_95
+finetune,C:\Users\andrerdrummond\Downloads\RoboVisionDrone\resultados\finetune_640px_30ep_20261123_153406\weights\best.pt,640,0.8503392966531204,0.6434080893900456,0.7111457589318619,0.389437485033766

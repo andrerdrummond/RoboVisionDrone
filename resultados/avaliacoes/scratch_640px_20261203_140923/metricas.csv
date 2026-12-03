@@ -1,0 +1,2 @@
+modelo,pesos,resolucao,precisao,recall,map50,map50_95
+scratch,C:\Users\andrerdrummond\Downloads\RoboVisionDrone\resultados\scratch_640px_100ep_20261202_081944\weights\best.pt,640,0.7877626998285259,0.5237785275184608,0.6023591301771793,0.31291912966534463

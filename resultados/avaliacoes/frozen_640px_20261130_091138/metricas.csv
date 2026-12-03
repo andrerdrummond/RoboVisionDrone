@@ -1,0 +1,2 @@
+modelo,pesos,resolucao,precisao,recall,map50,map50_95
+frozen,C:\Users\andrerdrummond\Downloads\RoboVisionDrone\resultados\frozen_640px_30ep_20261123_110855\weights\best.pt,640,0.8297365849809348,0.6537296754232386,0.7064718795447503,0.3755595191273518
