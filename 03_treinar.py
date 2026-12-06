@@ -90,11 +90,17 @@ modelo.train(
     seed=42,
     deterministic=True,
     freeze=freeze,
-    patience=15,
+    patience=30,
     project=str(pasta.parent.resolve()),
     name=pasta.name,
     exist_ok=True,
-    plots=True
+    plots=True,
+
+    optimizer="AdamW",
+    lr0=0.001,
+    lrf=0.01,
+    weight_decay=0.0005,
+    cos_lr=False,
 )
 
 print("\nTreinamento concluido!")
