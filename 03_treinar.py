@@ -90,7 +90,7 @@ modelo.train(
     seed=42,
     deterministic=True,
     freeze=freeze,
-    patience=30,
+    patience=50,
     project=str(pasta.parent.resolve()),
     name=pasta.name,
     exist_ok=True,
